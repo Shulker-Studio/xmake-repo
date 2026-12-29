@@ -5,6 +5,7 @@ package("sks-ranks-api")
     set_license("AGPL-3.0")
 
     add_urls("https://github.com/Shulker-Studio/SKS-Ranks.git")
+    add_versions("0.1.0", "4d1dcc38ae01e433a0c6eb0492518e23799ace4f")
 
     on_install(function(package)
         os.cp("include/sks", package:installdir("include"))
