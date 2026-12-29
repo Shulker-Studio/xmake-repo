@@ -5,6 +5,7 @@ package("sks-core")
 
     add_urls("https://github.com/Shulker-Studio/SKS-Core.git")
     add_versions("0.1.0", "2c7ba8c556ffb16accc1975a1fc6378f117ce594")
+    add_versions("0.2.0", "841e5aabb725fb77c11a9e729821c208a2062e6e")
 
     add_configs("target_type", {default = "server", values = {"server", "client"}})
 
