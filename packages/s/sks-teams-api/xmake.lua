@@ -5,6 +5,7 @@ package("sks-teams-api")
     set_license("AGPL-3.0")
 
     add_urls("https://github.com/Shulker-Studio/SKS-Teams.git")
+    add_versions("0.1.0", "84c62b06287383d1cad32396ccfce16d60df486b")
 
     on_install(function(package)
         os.cp("include/sks", package:installdir("include"))
